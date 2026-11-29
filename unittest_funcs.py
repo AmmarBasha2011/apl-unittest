@@ -128,5 +128,5 @@ UNITTEST_HELP = [
 ]
 
 IMPORT_NAME = "unittest"
-IMPORT_CHECK = "unittest\."
+IMPORT_CHECK = r"unittest\."
 IMPORT_STATEMENT = "import unittest"
