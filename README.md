@@ -103,6 +103,7 @@
 | `MagicMock` | `unittest.mock.MagicMock` | دالة |
 | `تصحيح_اختبار` | `unittest.mock.patch` | دالة |
 | `patch.object` | `unittest.mock.patch.object` | دالة |
+| `صحيح` | `assertTrue` | دالة |
 
 ## الملفات
 
