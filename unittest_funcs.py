@@ -101,6 +101,7 @@ UNITTEST_FUNCS = {
     "Mock": "unittest.mock.Mock",
     "MagicMock": "unittest.mock.MagicMock",
     "تصحيح_اختبار": "unittest.mock.patch",
+    "حالة_اختبار": "unittest.TestCase",
     "patch.object": "unittest.mock.patch.object",
     "صحيح": "assertTrue",
 }
@@ -110,7 +111,6 @@ UNITTEST_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(UNITTEST_FUNCS.
 UNITTEST_HELP = [
     "# === TestCase ===",
     "حالة_اختبار             - فئة حالة_اختبار",
-    "أنشئ_اختبار             - إنشاء حالة_اختبار",
     "setUp                    - قبل كل حالة_اختبار",
     "tearDown                 - بعد كل حالة_اختبار",
     "# === Assertions ===",
