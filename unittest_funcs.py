@@ -102,6 +102,7 @@ UNITTEST_FUNCS = {
     "MagicMock": "unittest.mock.MagicMock",
     "تصحيح_اختبار": "unittest.mock.patch",
     "patch.object": "unittest.mock.patch.object",
+    "صحيح": "assertTrue",
 }
 
 UNITTEST_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(UNITTEST_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
