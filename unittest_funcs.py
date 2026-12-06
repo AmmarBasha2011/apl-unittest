@@ -52,7 +52,7 @@ UNITTEST_FUNCS = {
     "تأكيد": "assertTrue",
     "خطأ_اختبار": "assertFalse",
     "هو": "assertIs",
-    "ليس": "assertIsNot",
+    "ليس_هو": "assertIsNot",
     "لا_شيء": "assertIsNone",
     "ليس_لا_شيء": "assertIsNotNone",
     "في_اختبار": "assertIn",

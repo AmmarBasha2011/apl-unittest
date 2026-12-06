@@ -63,7 +63,7 @@
 | `تأكيد` | `assertTrue` | دالة |
 | `خطأ_اختبار` | `assertFalse` | دالة |
 | `هو` | `assertIs` | دالة |
-| `ليس` | `assertIsNot` | دالة |
+| `ليس_هو` | `assertIsNot` | دالة |
 | `لا_شيء` | `assertIsNone` | دالة |
 | `ليس_لا_شيء` | `assertIsNotNone` | دالة |
 | `في_اختبار` | `assertIn` | دالة |
