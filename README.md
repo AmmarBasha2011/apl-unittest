@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة unittest للغة APL
 
 كلمات عربية إضافية للغة APL (unittest).
